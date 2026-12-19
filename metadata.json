@@ -1,0 +1,6 @@
+{
+  "name": "MapleDesk TSX",
+  "description": "Canadian market day trading signal terminal with VWAP, EMA, RSI, MACD, and ORB strategy engine plus a downloadable R Shiny bundle ready to deploy to RStudio Connect.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}

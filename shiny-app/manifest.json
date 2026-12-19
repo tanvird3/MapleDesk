@@ -1,0 +1,124 @@
+{
+  "version": 1,
+  "locale": "en_CA",
+  "platform": "4.4.1",
+  "metadata": {
+    "appmode": "shiny",
+    "primary_rmd": null,
+    "primary_html": null,
+    "content_category": null,
+    "has_parameters": false
+  },
+  "packages": {
+    "shiny": {
+      "Source": "CRAN",
+      "Repository": "CRAN",
+      "description": {
+        "Package": "shiny",
+        "Version": "1.9.1"
+      }
+    },
+    "bslib": {
+      "Source": "CRAN",
+      "Repository": "CRAN",
+      "description": {
+        "Package": "bslib",
+        "Version": "0.8.0"
+      }
+    },
+    "httr2": {
+      "Source": "CRAN",
+      "Repository": "CRAN",
+      "description": {
+        "Package": "httr2",
+        "Version": "1.0.5"
+      }
+    },
+    "jsonlite": {
+      "Source": "CRAN",
+      "Repository": "CRAN",
+      "description": {
+        "Package": "jsonlite",
+        "Version": "1.8.9"
+      }
+    },
+    "TTR": {
+      "Source": "CRAN",
+      "Repository": "CRAN",
+      "description": {
+        "Package": "TTR",
+        "Version": "0.24.4"
+      }
+    },
+    "dplyr": {
+      "Source": "CRAN",
+      "Repository": "CRAN",
+      "description": {
+        "Package": "dplyr",
+        "Version": "1.1.4"
+      }
+    },
+    "tidyr": {
+      "Source": "CRAN",
+      "Repository": "CRAN",
+      "description": {
+        "Package": "tidyr",
+        "Version": "1.3.1"
+      }
+    },
+    "tibble": {
+      "Source": "CRAN",
+      "Repository": "CRAN",
+      "description": {
+        "Package": "tibble",
+        "Version": "3.2.1"
+      }
+    },
+    "lubridate": {
+      "Source": "CRAN",
+      "Repository": "CRAN",
+      "description": {
+        "Package": "lubridate",
+        "Version": "1.9.3"
+      }
+    },
+    "plotly": {
+      "Source": "CRAN",
+      "Repository": "CRAN",
+      "description": {
+        "Package": "plotly",
+        "Version": "4.10.4"
+      }
+    },
+    "DT": {
+      "Source": "CRAN",
+      "Repository": "CRAN",
+      "description": {
+        "Package": "DT",
+        "Version": "0.33"
+      }
+    },
+    "scales": {
+      "Source": "CRAN",
+      "Repository": "CRAN",
+      "description": {
+        "Package": "scales",
+        "Version": "1.3.0"
+      }
+    },
+    "zoo": {
+      "Source": "CRAN",
+      "Repository": "CRAN",
+      "description": {
+        "Package": "zoo",
+        "Version": "1.8-12"
+      }
+    }
+  },
+  "files": {
+    "app.R": {},
+    "R/data_feed.R": {},
+    "R/indicators.R": {},
+    "R/strategy.R": {}
+  }
+}
